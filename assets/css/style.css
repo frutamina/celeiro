@@ -928,6 +928,12 @@ header img {
     justify-content: center;
 }
 
+.wrapper i {
+    color: black;
+}
+
+
+
 .wrapper .icon {
     position: relative;
     background: #fff;
@@ -990,11 +996,19 @@ header img {
     color: #fff;
 }
 
+.wrapper .facebook:hover i {
+    color: white;
+}
+
 .wrapper .twitter:hover,
 .wrapper .twitter:hover .tooltip,
 .wrapper .twitter:hover .tooltip::before {
     background: #1da1f2;
     color: #fff;
+}
+
+.wrapper .twitter:hover i {
+    color: white;
 }
 
 .wrapper .instagram:hover,
@@ -1004,6 +1018,10 @@ header img {
     color: #fff;
 }
 
+.wrapper .instagram:hover i {
+    color: white;
+}
+
 .wrapper .tiktok:hover,
 .wrapper .tiktok:hover .tooltip,
 .wrapper .tiktok:hover .tooltip::before {
@@ -1011,6 +1029,9 @@ header img {
     color: #fff;
 }
 
+.wrapper .tiktok:hover i {
+    color: white;
+}
 /* responsividade: esconder menu desktop e mostrar toggle */
 
 
